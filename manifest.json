@@ -1,0 +1,10 @@
+{
+  "id": "day-off-pilot",
+  "name": "Day Off Pilot",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Show public holidays, school holidays and working days of 37 countries and their regions in your notes.",
+  "author": "Day Off Pilot",
+  "authorUrl": "https://dayoffpilot.com",
+  "isDesktopOnly": false
+}
