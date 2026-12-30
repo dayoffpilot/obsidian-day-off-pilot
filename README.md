@@ -2,6 +2,10 @@
 
 Show public holidays, school holidays and working days in your notes, for 37 countries and their regions.
 
+## Install
+
+In Obsidian, open Settings, Community plugins, and search for **Day Off Pilot**. If it is not listed there yet, install it by hand: download `main.js`, `manifest.json` and `styles.css` from the [latest release](https://github.com/dayoffpilot/obsidian-day-off-pilot/releases/latest) into the folder `.obsidian/plugins/day-off-pilot` of your vault, then restart Obsidian and switch the plugin on.
+
 ## Set up
 
 Open the plugin's settings and choose your country and, if it has them, your region.
